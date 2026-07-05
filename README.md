@@ -146,15 +146,6 @@ os.environ["GEMINI_API_KEY"] = "your_gemini_api_key"
 * 🧮 Summarize or cluster lectures by topic
 * 💾 Integrate vector-store persistence (e.g., ChromaDB)
 
----
-
-## 👨‍💻 Author
-
-**Mohammed Enayatullah Safwan**
-🎓 *National Institute of Technology, Durgapur*
-📧 [LinkedIn](https://www.linkedin.com/in/mdsafwan86/) | [GitHub](https://github.com/safwanig)
-
-
 > ✨ *“Transform your lectures into knowledge-driven conversations — powered by AI.”*
 
 
